@@ -211,3 +211,4 @@ __marimo__/
 
 # Project specific files
 tidal_session.json
+.claude/
